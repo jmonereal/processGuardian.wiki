@@ -1,4 +1,3 @@
-Welcome to the processGuardian wiki!
 一个程序监护软件，可以监护一个程序是否正在运行，如果没有运行，则打开它。并且还能监测网络是否被断开，如果断开，则锁住屏幕。
 A program monitoring software that monitors whether a program is running and opens it if it is not running. It can also monitor whether the network is disconnected, and if it is disconnected, it locks the screen.
 
