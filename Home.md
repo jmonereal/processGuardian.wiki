@@ -6,4 +6,4 @@ A program monitoring software that monitors whether a program is running and ope
 
 Green no-installation run. During the first run, the system enters the background. If the config.ini file cannot be found, the system prompts the program to select the monitoring program. When turned off, it runs in the background. Double click again to access the Settings screen and use the built-in password yourpassword. The first line of the configuration file, path, indicates the path of the monitored program, and the second line indicates the encrypted password. The third line is the ip address of the ping network, and the fourth line detects the window size scaling value of the lock screen after the network is disconnected.
    熊娃上课时经常会把电子教室软件杀死，或者断开网线，希望这个可以帮到大家。
-  
+  Bear kids will often kill the electronic classroom software in class, or disconnect the network cable, I hope this can help everyone.
